@@ -214,4 +214,33 @@ testcase "Arguments" do
     end
   end
 
+  context "argument with options of its own" do
+    setup do
+      @comment = TomParse::TomDoc.new %{
+        # Duplicate some text an arbitrary number of times.
+        #
+        # text - The String to be duplicated.
+        # opts - Options for how it is done:
+        #        :sep   - A String to put between the copies,
+        #                 which may go on to another line.
+        #        :count - The Integer number of copies. Required.
+        #
+        # Returns the duplicated String.
+      }
+    end
+    test "knows the argument's description" do
+      @comment.args[1].description.assert == "Options for how it is done:"
+    end
+    test "knows the argument's options" do
+      @comment.args[1].options.map(&:name).assert == [:":sep", :":count"]
+    end
+    test "joins an option's description over lines" do
+      @comment.args[1].options[0].description.assert ==
+        "A String to put between the copies, which may go on to another line."
+    end
+    test "knows which options are required" do
+      @comment.args[1].options.map(&:required?).assert == [false, true]
+    end
+  end
+
 end

@@ -1,6 +1,8 @@
-.ergo/digest/
-.yardoc/
-log/
-pkg/
-web/
-/Gemfile.lock
+.yardoc
+log
+pkg
+tmp
+doc
+web
+*.gem
+Gemfile.lock

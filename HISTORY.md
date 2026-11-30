@@ -1,12 +1,20 @@
 # Release History
 
-## 0.4.3 / 2015-03-21
+## 0.5.0 / UNRELEASED
 
-This release fixes option parsing.
+TomParse is brought up to date: it needs Ruby 3.1 or newer. This release
+also carries the fixes made since 0.4.2, which were never published
+(a 0.4.3 was prepared in 2015 but not released).
 
 Changes:
 
-* Fix option parsing.
+* Fix parsing of options that run over more than one line. (Faraz Yashar)
+* Fix a line break left in the description of an argument's option when
+  it ran over more than one line.
+* Add `TomDoc#labels` as an alias of `#tags`.
+* Add `TomParse::VERSION`.
+* Fix typos in the documentation. (Chayoung You)
+* Tests run on Spectrum, in CI on Ruby 3.1 to 4.0.
 
 
 ## 0.4.2 / 2013-02-15

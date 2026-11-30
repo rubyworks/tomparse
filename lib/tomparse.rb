@@ -1,4 +1,5 @@
 module TomParse
+  require 'tomparse/version'
   require 'tomparse/parser'
   require 'tomparse/parse_error'
   require 'tomparse/argument'
