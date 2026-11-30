@@ -1,6 +1,6 @@
 # Release History
 
-## 0.5.0 / UNRELEASED
+## 0.5.0 / 2026-11-30
 
 TomParse is brought up to date: it needs Ruby 3.1 or newer. This release
 also carries the fixes made since 0.4.2, which were never published
