@@ -53,7 +53,7 @@ module TomParse
         indent = line.scan(/^\s*/)[0].to_s.size
 
         if last_indent && indent > last_indent
-          opts.last.description << line.squeeze(" ")
+          opts.last.description << " " << line.strip.squeeze(" ")
         else
           param, d = line.split(" - ")
           opts << Option.new(param.strip, d.strip) if param && d

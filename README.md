@@ -1,7 +1,7 @@
-# [TomParse](http://rubyworks.github.io//tomparse)
+# [TomParse](https://rubyworks.github.io/tomparse)
 
 [![Version](https://img.shields.io/gem/v/tomparse.svg)](https://rubygems.org/gems/tomparse)
-[![Build Status](https://travis-ci.org/rubyworks/tomparse.svg?branch=master)](https://travis-ci.org/rubyworks/tomparse)
+[![CI](https://github.com/rubyworks/tomparse/actions/workflows/ci.yml/badge.svg)](https://github.com/rubyworks/tomparse/actions/workflows/ci.yml)
 [![Issues](https://img.shields.io/github/issues-raw/rubyworks/tomparse.svg)](https://github.com/rubyworks/tomparse/issues)
 
 TomParse is a TomDoc parser for Ruby. It provides no other functionality than
@@ -51,6 +51,8 @@ looks something like this:
 TomParse is available as a Ruby gem.
 
     $ gem install tomparse
+
+TomParse needs Ruby 3.1 or newer.
 
 Use with Bundler by adding to your Gemfile (gems.rb file in the future).
 
@@ -164,11 +166,9 @@ with the more traditional concept of method signatures.
 
 ## Resources
 
-* [Website](http://rubyworks.github.com/tomparse)
-* [Source Code](http://github.com/rubyworks/tomparse) (Github)
-* [API Reference](http://rubydoc.info/gems/tomparse/frames")
-* [IRC Chat](http://chat.us.freenode.net/rubyworks)
-* [Upstream Repo](http://github.com/rubyworks/tomparse/tomparse.git)
+* [Website](https://rubyworks.github.io/tomparse)
+* [Source Code](https://github.com/rubyworks/tomparse)
+* [API Reference](https://rubydoc.info/gems/tomparse)
 
 
 ## Authors
@@ -186,9 +186,9 @@ with the more traditional concept of method signatures.
 
 TomParse is copyrighted open-source software.
 
-Copyright (c) 2012 [Rubyworks](http://rubyworks.github.com). All rights reserved.
+Copyright (c) 2012 [Rubyworks](https://github.com/rubyworks). All rights reserved.
 
-TomParse is distributable under the terms of the [BSD-2-Clause]((http://www.spdx.org/licenses/BSD-2-Clause) license.
+TomParse is distributable under the terms of the [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause) license.
 
 See LICENSE.txt for details.
 

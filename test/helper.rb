@@ -1,4 +1,3 @@
-require 'citron'
 require 'ae'
 
 if ENV['coverage']

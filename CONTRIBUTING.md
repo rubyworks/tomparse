@@ -1,25 +1,22 @@
 # CONTRIBUTING
 
 
-## Build Requirements
+## Requirements
 
-* [Rubytest](http://rubyworks.github.com/rubytest) (testing)
-* [Citron](http://rubyworks.github.com/citron) (testing)
-* [AE](http://rubyworks.github.com/ae) (testing)
-* [Rulebow](http://detroit.github.com/rulebow) (building)
-* [Detroit](http://detroit.github.com/detroit) (building)
+* [Rubytest](https://github.com/rubyworks/rubytest) (testing)
+* [Spectrum](https://github.com/rubyworks/spectrum) (testing)
+* [AE](https://github.com/rubyworks/ae) (testing)
 
-The last is not being used currently, but will be once it is fixed.
+Install them with `bundle install`.
 
 
 ## Running Tests
 
 To run the test suite use:
 
-    $ bundle exec rubytest -Ilib test/
+    $ bundle exec rake test
 
-To add test coverage use:
+To add test coverage, install SimpleCov and use:
 
-    $ bundle exec rubytest -c simplecov -Ilib test/
-
+    $ coverage=1 bundle exec rake test
 
